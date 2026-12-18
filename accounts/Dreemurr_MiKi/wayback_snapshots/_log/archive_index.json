@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-10-19T19:42:28",
+  "last_updated": "2026-12-18T08:10:11",
   "html": {
     "https://web.archive.org/web/20260715152517if_/https://twitter.com/Dreemurr_Miki/status/2077414205188124703": {
       "status": "done",
@@ -215,6 +215,60 @@
     "https://web.archive.org/web/20261011084109if_/https://twitter.com/Dreemurr_Miki/status/2109202631507783884": {
       "status": "done",
       "last_updated": "2026-10-19T19:42:00"
+    },
+    "https://web.archive.org/web/20261018091008if_/https://twitter.com/Dreemurr_Miki/status/2111746642315493401": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:29"
+    },
+    "https://web.archive.org/web/20261025101605if_/https://twitter.com/Dreemurr_Miki/status/2114299956030796037": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:29"
+    },
+    "https://web.archive.org/web/20261018133834if_/https://twitter.com/Dreemurr_Miki/status/2111814196941730161": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:29"
+    },
+    "https://web.archive.org/web/20261016102702if_/https://twitter.com/Dreemurr_Miki/status/2111041219136516595": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:29"
+    },
+    "https://web.archive.org/web/20261013222205if_/https://twitter.com/Dreemurr_Miki/status/2110134005253484763": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:29"
+    },
+    "https://web.archive.org/web/20261026101752if_/https://twitter.com/Dreemurr_Miki/status/2114662792569426121": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:29"
+    },
+    "https://web.archive.org/web/20261013222120if_/https://twitter.com/Dreemurr_Miki/status/2110133814114791498": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:29"
+    },
+    "https://web.archive.org/web/20261025073944if_/https://twitter.com/Dreemurr_Miki/status/2114260608451277287": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:29"
+    },
+    "https://web.archive.org/web/20261019101856if_/https://twitter.com/Dreemurr_Miki/status/2112126342074404943": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:29"
+    },
+    "https://web.archive.org/web/20261021102031if_/https://twitter.com/Dreemurr_Miki/status/2112851519183761567": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:30"
+    },
+    "https://web.archive.org/web/20261027132947if_/https://twitter.com/Dreemurr_Miki/status/2115073475886842012": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:35"
+    },
+    "https://web.archive.org/web/20261031105250if_/https://twitter.com/Dreemurr_Miki/status/2116483527990517944": {
+      "status": "failed",
+      "last_updated": "2026-12-18T08:09:40",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261031105250if_/https://twitter.com/Dreemurr_Miki/status/2116483527990517944",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261117124244if_/https://twitter.com/Dreemurr_Miki/status/2122671781014020126": {
+      "status": "done",
+      "last_updated": "2026-12-18T08:09:41"
     }
   },
   "images": {
@@ -343,6 +397,36 @@
         "20261011103858_twitter_com_Dreemurr_Miki_status_2109232281860620323.json"
       ],
       "last_updated": "2026-10-19T19:42:01"
+    },
+    "https://pbs.twimg.com/media/HM2NuoGa4AAg-go.jpg": {
+      "status": "failed_all",
+      "referenced_by": [
+        "20261018133834_twitter_com_Dreemurr_Miki_status_2111814196941730161.json"
+      ],
+      "last_updated": "2026-12-18T08:10:11",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20261018133834/https://pbs.twimg.com/media/HM2NuoGa4AAg-go.jpg",
+      "miss_count": 1
+    },
+    "https://pbs.twimg.com/media/HVH_t92aMAAiPzD.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261021102031_twitter_com_Dreemurr_Miki_status_2112851519183761567.json"
+      ],
+      "last_updated": "2026-12-18T08:09:42"
+    },
+    "https://pbs.twimg.com/media/HVoo7Mpb0AAxgZb.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261027132947_twitter_com_Dreemurr_Miki_status_2115073475886842012.json"
+      ],
+      "last_updated": "2026-12-18T08:09:42"
+    },
+    "https://pbs.twimg.com/media/HXUsQSQaIAEyqRW.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261117124244_twitter_com_Dreemurr_Miki_status_2122671781014020126.json"
+      ],
+      "last_updated": "2026-12-18T08:09:42"
     }
   },
   "videos": {},
@@ -402,7 +486,19 @@
         "20261011103858_twitter_com_Dreemurr_Miki_status_2109232281860620323.json",
         "20261011104512_twitter_com_Dreemurr_Miki_status_2109233850685514081.json",
         "20261011120735_twitter_com_Dreemurr_Miki_status_2109254585193795646.json",
-        "20261011222821_twitter_com_Dreemurr_Miki_status_2109410806853230973.json"
+        "20261011222821_twitter_com_Dreemurr_Miki_status_2109410806853230973.json",
+        "20261013222120_twitter_com_Dreemurr_Miki_status_2110133814114791498.json",
+        "20261013222205_twitter_com_Dreemurr_Miki_status_2110134005253484763.json",
+        "20261016102702_twitter_com_Dreemurr_Miki_status_2111041219136516595.json",
+        "20261018091008_twitter_com_Dreemurr_Miki_status_2111746642315493401.json",
+        "20261018133834_twitter_com_Dreemurr_Miki_status_2111814196941730161.json",
+        "20261019101856_twitter_com_Dreemurr_Miki_status_2112126342074404943.json",
+        "20261021102031_twitter_com_Dreemurr_Miki_status_2112851519183761567.json",
+        "20261025073944_twitter_com_Dreemurr_Miki_status_2114260608451277287.json",
+        "20261025101605_twitter_com_Dreemurr_Miki_status_2114299956030796037.json",
+        "20261026101752_twitter_com_Dreemurr_Miki_status_2114662792569426121.json",
+        "20261027132947_twitter_com_Dreemurr_Miki_status_2115073475886842012.json",
+        "20261117124244_twitter_com_Dreemurr_Miki_status_2122671781014020126.json"
       ],
       "last_updated": "2026-08-07T09:59:44"
     },
@@ -519,14 +615,18 @@
       "status": "done",
       "referenced_by": [
         "20260911024320_twitter_com_Dreemurr_Miki_status_2098240949885325356.json",
-        "20261011120735_twitter_com_Dreemurr_Miki_status_2109254585193795646.json"
+        "20261011120735_twitter_com_Dreemurr_Miki_status_2109254585193795646.json",
+        "20261021102031_twitter_com_Dreemurr_Miki_status_2112851519183761567.json",
+        "20261026101752_twitter_com_Dreemurr_Miki_status_2114662792569426121.json"
       ],
       "last_updated": "2026-09-28T08:40:33"
     },
     "https://pbs.twimg.com/profile_images/2079403446588035072/WZXyaWgD_normal.jpg": {
       "status": "done",
       "referenced_by": [
-        "20260927103728_twitter_com_Dreemurr_Miki_status_2104158473978052637.json"
+        "20260927103728_twitter_com_Dreemurr_Miki_status_2104158473978052637.json",
+        "20261027132947_twitter_com_Dreemurr_Miki_status_2115073475886842012.json",
+        "20261117124244_twitter_com_Dreemurr_Miki_status_2122671781014020126.json"
       ],
       "last_updated": "2026-09-28T08:40:33"
     },
@@ -545,6 +645,24 @@
         "20261011103858_twitter_com_Dreemurr_Miki_status_2109232281860620323.json"
       ],
       "last_updated": "2026-10-19T19:42:28"
+    },
+    "https://pbs.twimg.com/profile_images/1966797744988717056/hOaZWqkL_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261013222120_twitter_com_Dreemurr_Miki_status_2110133814114791498.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2105656857566363648/9Z9afh0k_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261016102702_twitter_com_Dreemurr_Miki_status_2111041219136516595.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2063959820148064256/gZr_9bTC_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261018133834_twitter_com_Dreemurr_Miki_status_2111814196941730161.json"
+      ]
     }
   },
   "media": {
@@ -1203,6 +1321,153 @@
         ]
       },
       "last_updated": "2026-10-19T19:42:28"
+    },
+    "20261013222120_twitter_com_Dreemurr_Miki_status_2110133814114791498.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg",
+          "https://pbs.twimg.com/profile_images/1966797744988717056/hOaZWqkL_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:09:41"
+    },
+    "20261013222205_twitter_com_Dreemurr_Miki_status_2110134005253484763.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:09:41"
+    },
+    "20261016102702_twitter_com_Dreemurr_Miki_status_2111041219136516595.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2105656857566363648/9Z9afh0k_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:09:41"
+    },
+    "20261018091008_twitter_com_Dreemurr_Miki_status_2111746642315493401.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:09:41"
+    },
+    "20261018133834_twitter_com_Dreemurr_Miki_status_2111814196941730161.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HM2NuoGa4AAg-go.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2063959820148064256/gZr_9bTC_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:10:11"
+    },
+    "20261019101856_twitter_com_Dreemurr_Miki_status_2112126342074404943.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:09:41"
+    },
+    "20261021102031_twitter_com_Dreemurr_Miki_status_2112851519183761567.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HVH_t92aMAAiPzD.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2059265211140628480/H5bnzVuA_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:09:42"
+    },
+    "20261025073944_twitter_com_Dreemurr_Miki_status_2114260608451277287.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:09:41"
+    },
+    "20261025101605_twitter_com_Dreemurr_Miki_status_2114299956030796037.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:09:41"
+    },
+    "20261026101752_twitter_com_Dreemurr_Miki_status_2114662792569426121.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2059265211140628480/H5bnzVuA_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:09:41"
+    },
+    "20261027132947_twitter_com_Dreemurr_Miki_status_2115073475886842012.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HVoo7Mpb0AAxgZb.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2079403446588035072/WZXyaWgD_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:09:42"
+    },
+    "20261117124244_twitter_com_Dreemurr_Miki_status_2122671781014020126.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HXUsQSQaIAEyqRW.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2070814983592562688/vPtUGMbw_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2079403446588035072/WZXyaWgD_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-18T08:09:42"
     }
   }
 }
